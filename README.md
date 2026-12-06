@@ -8,8 +8,8 @@
 
 | Resource | URL |
 | :--- | :--- |
-| **Live Demo URL (Vercel)** | `[https://geoaudit-ai-eight.vercel.app](https://geoaudit-ai-eight.vercel.app)` |
-| **Live API Health URL (Render)** | `[https://geoaudit-ai-api.onrender.com/api/health](https://geoaudit-ai-api.onrender.com/api/health)` |
+| **Live Demo URL (Vercel)** | [https://geoaudit-ai-eight.vercel.app](https://geoaudit-ai-eight.vercel.app) |
+| **Live API Health URL (Render)** | [https://geoaudit-ai-api.onrender.com/api/health](https://geoaudit-ai-api.onrender.com/api/health) |
 | **3-Minute Demo Video URL** | `https://<your-demo-video-link>` *(update after recording)* |
 
 ---
@@ -105,7 +105,7 @@ cd frontend
 npm install
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000) for the Command Center and [http://localhost:8000/docs](http://localhost:8000/docs) for OpenAPI docs.
+Open http://localhost:3000 for the Command Center and http://localhost:8000/docs for OpenAPI docs.
 
 ### 4. Run the Full v2 End-to-End Verification Suite
 ```powershell
