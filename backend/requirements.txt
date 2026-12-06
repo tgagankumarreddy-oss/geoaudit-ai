@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.7
+pydantic-settings
+asyncpg
+google-genai
+pillow
+python-multipart
+python-dotenv
+httpx
+reportlab

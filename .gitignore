@@ -1,0 +1,76 @@
+# Video & Demo Generation Artifacts (never commit large media or video scripts)
+demo_output/
+demo_assets/
+scripts/build_demo_video.py
+backend/scripts/build_demo_video.py
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.gif
+*.mp3
+*.wav
+*.aac
+*.m4a
+*.srt
+*.vtt
+screenshots/
+video_frames/
+captures/
+
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+backend/.venv/
+scripts/.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vercel
+
+# Logs & OS / Editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+backend/.env
+.env.local
+frontend/.env.local
+.env.*.local
+
+# Explicit Allowlist Exceptions (MUST remain tracked for Render & Vercel)
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+!backend/static/
+!backend/static/samples/
+!backend/static/samples/*.png
+
+# Cached public satellite tiles/imagery fetched at runtime
+backend/static/satellite_cache/
