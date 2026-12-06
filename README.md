@@ -8,8 +8,8 @@
 
 | Resource | URL |
 | :--- | :--- |
-| **Live Demo URL (Vercel)** | `https://<your-vercel-app>.vercel.app` *(update after Vercel deploy)* |
-| **Live API Health URL (Render)** | `https://<your-render-api>.onrender.com/api/health` *(update after Render deploy)* |
+| **Live Demo URL (Vercel)** | `[https://geoaudit-ai-eight.vercel.app](https://geoaudit-ai-eight.vercel.app)` |
+| **Live API Health URL (Render)** | `[https://geoaudit-ai-api.onrender.com/api/health](https://geoaudit-ai-api.onrender.com/api/health)` |
 | **3-Minute Demo Video URL** | `https://<your-demo-video-link>` *(update after recording)* |
 
 ---
@@ -127,11 +127,11 @@ Uses `--skip-existing` by default so persisted Neon audits are hydrated with zer
    - `GEMINI_API_KEY` *(secret)*
    - `DATABASE_URL` *(secret)*
    - `GEMINI_MODEL=gemini-4-hydrogen`
-   - `FRONTEND_URL=https://<your-vercel-app>.vercel.app`
-   - `CORS_ORIGINS=https://<your-vercel-app>.vercel.app`
+   - `FRONTEND_URL=[https://geoaudit-ai-eight.vercel.app](https://geoaudit-ai-eight.vercel.app)`
+   - `CORS_ORIGINS=[https://geoaudit-ai-eight.vercel.app](https://geoaudit-ai-eight.vercel.app)`
    - `CORS_ORIGIN_REGEX=^https://.*\.vercel\.app$`
 
 ### 3. Vercel Next.js Frontend
 1. Import the repository in Vercel with **Root Directory** set to `frontend`.
-2. Set `NEXT_PUBLIC_API_BASE_URL=https://<your-render-api>.onrender.com` (no trailing slash).
+2. Set `NEXT_PUBLIC_API_BASE_URL=[https://geoaudit-ai-api.onrender.com](https://geoaudit-ai-api.onrender.com)` (no trailing slash).
 3. Deploy — Leaflet runs cleanly client-side via `next/dynamic(..., { ssr: false })`, and all `/verify/[audit_id]` verification routes resolve dynamically against Render.
