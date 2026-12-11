@@ -10,7 +10,7 @@
 | :--- | :--- |
 | **Live Demo URL (Vercel)** | [https://geoaudit-ai-eight.vercel.app](https://geoaudit-ai-eight.vercel.app) |
 | **Live API Health URL (Render)** | [https://geoaudit-ai-api.onrender.com/api/health](https://geoaudit-ai-api.onrender.com/api/health) |
-| **3-Minute Demo Video URL** | `https://<your-demo-video-link>` *(update after recording)* |
+| **3-Minute Demo Video URL** | [https://youtu.be/IErvSJLOaiY](https://youtu.be/IErvSJLOaiY) |
 
 ---
 
